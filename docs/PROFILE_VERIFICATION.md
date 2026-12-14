@@ -55,7 +55,7 @@ Windows/macOS/Linux reflect documented development/build environments, not equal
 Unverified Spring/Kafka/Docker expertise is omitted.
 
 Original banner URLs, name, typing animation, button destinations, view counter, slogan and closing quote
-are preserved. Fourteen self-contained project/toolkit SVGs use system fonts and an opaque dark surface.
+are preserved. Fifteen self-contained project/toolkit SVGs use system fonts and an opaque dark surface.
 Project images prefer 390px and wrap on narrow screens; toolkit uses a mobile source.
 
 Snake filenames and output branch remain compatible. Both output publishers share a concurrency group

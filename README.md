@@ -27,7 +27,7 @@ My work spans **Database Internals**, **Systems Engineering**, **Compiler Engine
 
 ## 02 // FLAGSHIP PROJECT
 
-<a href="https://github.com/EmreBEYS/YEKDB"><img src="assets/projects/yekdb.svg" width="100%" alt="YEKDB: a relational database engine built from scratch in Java 21; V1 complete, V2 in progress" /></a>
+<a href="https://github.com/EmreBEYS/YEKDB"><picture><source media="(max-width: 600px)" srcset="assets/projects/yekdb-mobile.svg" /><img src="assets/projects/yekdb.svg" width="100%" alt="YEKDB: a relational database engine built from scratch in Java 21; V1 complete, V2 in progress" /></picture></a>
 
 **YEKDB** connects a SQL parser, B+ tree indexes and a page-oriented storage engine with transaction management and ACID-oriented reliability work. The current source includes physical WAL, crash recovery, checkpoints, an LRU buffer pool, cost-based query optimization and row-level concurrency control.
 

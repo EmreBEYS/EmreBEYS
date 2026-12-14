@@ -18,6 +18,24 @@ def check_svg(path):
     assert not re.search(r"\bon\w+\s*=|(?:href|src)\s*=\s*['\"](?:https?:|javascript:)", data, re.I), path
 
 
+def prepare_generated(path):
+    # Edit the opening tag only; reserializing the tree could alter animation selectors.
+    data = path.read_text(encoding="utf-8")
+    root = ET.fromstring(data)
+    additions = ""
+    if not root.get("viewBox"):
+        width = float(root.attrib["width"].removesuffix("px"))
+        height = float(root.attrib["height"].removesuffix("px"))
+        additions += f' viewBox="0 0 {width:g} {height:g}"'
+    if not root.get("role"):
+        additions += ' role="img"'
+    title = ""
+    if root.find("{http://www.w3.org/2000/svg}title") is None:
+        title = "<title>" + ("Contribution Snake" if "snake" in path.name else "Pac-Man Contribution Animation") + "</title>"
+    data = re.sub(r"(<svg\b[^>]*)(>)", lambda m: m[1] + additions + m[2] + title, data, count=1)
+    path.write_text(data, encoding="utf-8")
+
+
 class ProfileHTML(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -51,6 +69,7 @@ def main():
         paths = sorted((ROOT / "dist").glob("*.svg"))
         assert paths, "No generated SVGs"
         for path in paths:
+            prepare_generated(path)
             check_svg(path)
         print(f"Validated {len(paths)} generated SVG files")
         return

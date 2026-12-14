@@ -1,449 +1,164 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:312e81,100:7c3aed&text=Yunus%20Emre%20KUL&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Computer%20Engineering%20%E2%80%A2%20Systems%20Engineering%20%E2%80%A2%20Database%20Internals&descAlignY=58&descSize=15&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,45:312e81,100:7c3aed&text=Yunus%20Emre%20KUL&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Computer%20Engineering%20%E2%80%A2%20Systems%20Engineering%20%E2%80%A2%20Database%20Internals&descAlignY=58&descSize=15&animation=fadeIn"  alt="Yunus Emre KUL — Computer Engineering" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=8B5CF6&center=true&vCenter=true&width=850&lines=Building+Database+Systems+from+Scratch;Database+Internals+%26+Systems+Engineering;Compiler+Design+%26+Backend+Development;Machine+Learning+%26+Geospatial+Analysis;Build+%E2%80%A2+Break+%E2%80%A2+Understand+%E2%80%A2+Improve" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=8B5CF6&center=true&vCenter=true&width=850&lines=Building+Database+Systems+from+Scratch;Database+Internals+%26+Systems+Engineering;Compiler+Design+%26+Backend+Development;Machine+Learning+%26+Geospatial+Analysis;Build+%E2%80%A2+Break+%E2%80%A2+Understand+%E2%80%A2+Improve"  alt="Engineering focus areas" />
 
 <br/>
 
 <a href="https://github.com/EmreBEYS">
-  <img src="https://img.shields.io/badge/GitHub-EmreBEYS-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-EmreBEYS-181717?style=for-the-badge&logo=github&logoColor=white"  alt="GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/yunus-emre-kul-8a75b82b6/">
-  <img src="https://img.shields.io/badge/LinkedIn-Yunus%20Emre%20KUL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Yunus%20Emre%20KUL-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"  alt="LinkedIn" />
 </a>
 <a href="https://emrebeys.github.io">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white"  alt="Portfolio" />
 </a>
 
 </div>
 
----
 
-## 👨‍💻 About Me
+## 01 // ENGINEERING PROFILE
 
-<table>
-<tr>
-<td width="52%" valign="top">
+Computer Engineering student at **İnönü University**, based in Malatya, Türkiye. I build systems from first principles to understand their architecture, correctness and engineering trade-offs.
 
-🎓 **Computer Engineering Student — İnönü University**
+My work spans **Database Internals**, **Systems Engineering**, **Compiler Engineering**, **Networking & Telecommunications**, and **Machine Learning**. YEKDB is my primary long-term engineering project.
 
-🗄️ **Database Internals & Storage Engines**
+## 02 // FLAGSHIP PROJECT
 
-⚙️ **Systems Engineering & Backend Development**
+<a href="https://github.com/EmreBEYS/YEKDB"><picture><source media="(max-width: 600px)" srcset="assets/projects/yekdb-mobile.svg" /><img src="assets/projects/yekdb.svg" width="100%" alt="YEKDB: a relational database engine built from scratch in Java 21; V1 complete, V2 in progress" /></picture></a>
 
-🏗️ **Software Architecture & System Design**
+**YEKDB** connects a SQL parser, B+ tree indexes and a page-oriented storage engine with transaction management and ACID-oriented reliability work. The current source includes physical WAL, crash recovery, checkpoints, an LRU buffer pool, cost-based query optimization and row-level concurrency control.
 
-🧠 **Machine Learning & Data Engineering**
+**MVCC is opt-in per database:** snapshot visibility and row-version chains are implemented; MVCC reads currently use visibility scans rather than historical B+ tree access. V2 remains in progress.
 
-🌐 **Networking & Telecommunications**
+[Source code](https://github.com/EmreBEYS/YEKDB) · [Latest release: v1.0.22](https://github.com/EmreBEYS/YEKDB/releases/tag/v1.0.22) · [Release history](https://github.com/EmreBEYS/YEKDB/releases) · [Verification notes](docs/PROFILE_VERIFICATION.md)
 
-📍 **Malatya, Türkiye**
-
-I build software systems from scratch to understand their internal architecture, engineering trade-offs and fundamental principles.
-
-My primary project is **YEKDB**, a relational database management system developed from scratch in Java.
-
-</td>
-<td width="48%" valign="top">
-
-```java
-public class YunusEmreKul {
-
-    String role = "Computer Engineering Student";
-    String university = "Inonu University";
-    String mainLanguage = "Java";
-    String mainProject = "YEKDB";
-
-    String[] engineeringFocus = {
-        "Database Internals",
-        "Systems Engineering",
-        "Compiler Design",
-        "Backend Development",
-        "Distributed Systems",
-        "Machine Learning",
-        "Networking"
-    };
-
-    String philosophy =
-        "Build. Break. Understand. Improve.";
-}
-```
-
-</td>
-</tr>
-</table>
-
----
-
-## 🗄️ Flagship Project — YEKDB
+## 03 // ACTIVE DEVELOPMENT
 
 <div align="center">
 
-# YEKDB
-
-### Relational Database Management System
-
-**Designed and developed from scratch in Java**
-
-![Java](https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-Testing-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active%20Development-22C55E?style=for-the-badge)
-
-![Release](https://img.shields.io/github/v/release/EmreBEYS/YEKDB?style=flat-square&color=7C3AED)
-![Stars](https://img.shields.io/github/stars/EmreBEYS/YEKDB?style=flat-square)
-![Commits](https://img.shields.io/github/commit-activity/m/EmreBEYS/YEKDB?style=flat-square)
+<a href="https://github.com/EmreBEYS/YEKDB"><img src="assets/projects/yekdb-v2.svg" width="390" alt="YEKDB V2: IN PROGRESS / SPRINT 01-11" /></a>
+<a href="https://github.com/EmreBEYS/YEKCompiler"><img src="assets/projects/yekcompiler.svg" width="390" alt="YEKCompiler: IN PROGRESS / SPRINT 00-07" /></a>
+<a href="https://github.com/EmreBEYS/Telecom-Network-Simulation"><img src="assets/projects/telecom.svg" width="390" alt="Telecom Network Simulation: IN PROGRESS / 5 LABS DOCUMENTED" /></a>
 
 </div>
 
-YEKDB is an educational relational database engine focused on understanding how modern database systems work internally, from physical storage to SQL execution and transaction management.
+**YEKCompiler:** a Rust implementation of a C17 subset front end. Lexer and expression parsing are available as libraries; executable compilation and code generation are future work.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Telecom:** five documented Packet Tracer labs (00–04), covering LAN, inter-network routing, VLAN segmentation, inter-VLAN routing and static routing. Lab 04 records connectivity, traceroute and WAN failure/recovery checks; dynamic routing remains planned.
 
-### Storage & Execution
-
-- Physical Storage Engine
-- Page and Record Management
-- SQL Lexer and Parser
-- Query Execution Engine
-- B+ Tree Indexing
-- Database and Table Management
-- CRUD Operations
-- Views and Triggers
-
-</td>
-<td width="50%" valign="top">
-
-### Reliability & Architecture
-
-- Transaction Management
-- ACID Principles
-- Concurrency Control
-- Physical Write-Ahead Log
-- Log Sequence Numbers
-- CRC32 Integrity Validation
-- Automated Testing
-- Windows and macOS Packaging
-
-</td>
-</tr>
-</table>
-
-### 🏗️ Conceptual Architecture
-
-```text
-YEKDB
-│
-├── SQL Layer
-│   ├── Lexer
-│   ├── Parser
-│   └── Query Execution
-│
-├── Database Engine
-│   ├── Database Management
-│   ├── Table Management
-│   └── Index Management
-│
-├── Storage Engine
-│   ├── Page Management
-│   ├── Record Management
-│   └── B+ Tree
-│
-├── Transaction Layer
-│   ├── Transaction Management
-│   ├── Concurrency Control
-│   └── ACID
-│
-├── Durability Layer
-│   ├── Physical WAL
-│   ├── LSN
-│   └── CRC32 Validation
-│
-└── Testing & Distribution
-    ├── Automated Tests
-    ├── Windows
-    └── macOS
-```
-
-### 🛣️ Development Roadmap
-
-| Generation | Engineering Focus | Status |
-|---|---|---|
-| YEKDB V1 | Core Relational Database Engine | Completed |
-| YEKDB V2 | Recovery, Reliability & Management Tools | In Progress |
-| YEKDB V3 | Advanced Database Architecture | Planned |
-| Distributed YEKDB | Distributed Storage, Replication & Consensus | Planned |
+## 04 // RESEARCH & MACHINE LEARNING
 
 <div align="center">
 
-<a href="https://github.com/EmreBEYS/YEKDB">
-<img src="https://img.shields.io/badge/Explore-YEKDB-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://github.com/EmreBEYS/YEKDB/releases">
-<img src="https://img.shields.io/badge/Download-Releases-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/EmreBEYS/earthquake-building-damage-analysis"><img src="assets/projects/earthquake.svg" width="390" alt="Earthquake Damage Analysis: RESEARCH PROTOTYPE / V4" /></a>
+<a href="https://github.com/EmreBEYS/uci-cleveland-heart-disease-ml"><img src="assets/projects/cleveland.svg" width="390" alt="Cleveland Heart Disease ML: CORE SCOPE COMPLETE" /></a>
 
 </div>
 
----
+**Earthquake research** combines Copernicus/OSM data, geospatial processing, building-damage mapping, temporal change analysis and spatial machine-learning validation in Malatya. The dashboard and reporting prototype are implemented; minority-class recovery remains weak, so the work reports model limitations alongside maps. Developed with **Fatih Şahin and Bilal Solmaz**.
 
-## 🚀 Featured Engineering Projects
+**Cleveland ML** emphasizes leakage-aware preprocessing, nested cross-validation, calibration, SHAP and external-site evaluation. The core analysis and demo are implemented; the README still lists a demo screenshot and v1.0 tag as pending. Research and education use only.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌍 Earthquake Building Damage Analysis
-
-![Status](https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square)
-
-Machine learning and geospatial analysis of building damage following the February 6, 2023 earthquakes in Malatya, Türkiye.
-
-**Engineering Highlights**
-
-- Geospatial Data Processing
-- Copernicus Emergency Mapping
-- OpenStreetMap Integration
-- Building-Level Damage Prediction
-- Spatial Model Validation
-- Temporal Change Analysis
-- Interactive Map Visualization
-
-`Python` `Machine Learning` `GIS` `GeoJSON`
-
-[Explore Repository](https://github.com/EmreBEYS/earthquake-building-damage-analysis)
-
-</td>
-<td width="50%" valign="top">
-
-### ❤️ UCI Cleveland Heart Disease ML
-
-![Status](https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square)
-
-Interpretable machine learning project based on the UCI Cleveland Heart Disease dataset.
-
-**Engineering Highlights**
-
-- Exploratory Data Analysis
-- Data Preprocessing
-- Classification Models
-- Performance Evaluation
-- Feature Analysis
-- Explainable Machine Learning
-
-`Python` `Data Science` `Machine Learning`
-
-[Explore Repository](https://github.com/EmreBEYS/uci-cleveland-heart-disease-ml)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚙️ YEKCompiler
-
-![Status](https://img.shields.io/badge/Status-Planned-2563EB?style=flat-square)
-
-A compiler engineering project focused on understanding programming language implementation from scratch.
-
-**Planned Architecture**
-
-- Lexical Analysis
-- Syntax Analysis
-- Abstract Syntax Tree
-- Semantic Analysis
-- Symbol Table
-- Intermediate Representation
-- Code Generation
-- Compiler Optimization
-
-`Compiler Design` `Algorithms` `Programming Languages`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 Telecommunication Engineering Project
-
-![Status](https://img.shields.io/badge/Status-Planned-2563EB?style=flat-square)
-
-An engineering project focused on networking and telecommunication systems.
-
-**Planned Research Areas**
-
-- Network Architecture
-- Network Protocols
-- Traffic Analysis
-- Performance Monitoring
-- Network Simulation
-- Infrastructure Reliability
-
-`Networking` `Telecommunications` `System Design`
-
-</td>
-</tr>
-</table>
-
----
-
-## 📂 Additional Projects
-
-| Project | Engineering Area | Repository |
-|---|---|---|
-| Java Data Structures Visualizer | Data Structures & Algorithms | [GitHub](https://github.com/EmreBEYS/Java-Data-Structures-Visualizer) |
-| Public Transport Decision Support System | Simulation & Decision Support | [GitHub](https://github.com/EmreBEYS/Public-Transport-Decision-Support-System) |
-| YOLO Passenger Counter | Computer Vision & Transportation | [GitHub](https://github.com/EmreBEYS/YOLO-Passenger-Counter) |
-| AI Traffic Sign Reader | Deep Learning & Image Classification | AI / Flask |
-
----
-
-## 🛠️ Technical Stack
+## 05 // SELECTED ENGINEERING PROJECTS
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,python,cpp,cs,js&theme=dark"/>
-
-### Backend & Database Technologies
-
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,maven,spring,flask&theme=dark"/>
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,pycharm&theme=dark"/>
-
-### Operating Systems
-
-<img src="https://skillicons.dev/icons?i=linux,windows,apple&theme=dark"/>
+<a href="https://github.com/EmreBEYS/python-data-mining-exercises"><img src="assets/projects/data-mining.svg" width="390" alt="Python Data Mining Exercises: 13/13 SPRINTS IMPLEMENTED" /></a>
+<a href="https://github.com/EmreBEYS/MOTAS-Smart-Dispatch-System"><img src="assets/projects/smart-dispatch.svg" width="390" alt="MOTAS Smart Dispatch: ACADEMIC / PERSONAL PROTOTYPE" /></a>
+<a href="https://github.com/EmreBEYS/YOLO-Passenger-Counter"><img src="assets/projects/passenger-counter.svg" width="390" alt="YOLO Passenger Counter: ACADEMIC DEMO COMPLETE" /></a>
+<a href="https://github.com/EmreBEYS/Java-Data-Structures-Visualizer"><img src="assets/projects/data-structures.svg" width="390" alt="Java Data Structures Visualizer: CORE SCOPE COMPLETE" /></a>
+<a href="https://github.com/EmreBEYS/Public-Transport-Decision-Support-System"><img src="assets/projects/transport-dss.svg" width="390" alt="Public Transport DSS: SIMULATION PROTOTYPE COMPLETE" /></a>
+<a href="https://github.com/oskayfrt/Kutuphane-Odunc-Iade-Sistemi"><img src="assets/projects/library.svg" width="390" alt="Library Management System: TEAM CONTRIBUTION" /></a>
 
 </div>
 
----
+The passenger counter measures detections per frame; unique-person tracking and reliable entry/exit counting are outside its current scope. The MOTAŞ prototype is a personal academic project, unaffiliated with the operator.
 
-## 🎯 Engineering Focus
+**Library Management System — four-person team:** my responsibilities cover application integration, custom queue/stack structures, search/sort algorithms and file storage. The linked public repository is an earlier team snapshot; it does not verify the latest local application or its release status.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<details>
+<summary>More engineering practice</summary>
 
-### Systems Engineering
+- [Digital Image Processing](https://github.com/EmreBEYS/digital-image-processing-python) — convolution, filtering, edge detection and numerical image-quality metrics.
+- [NLP Text Classification](https://github.com/EmreBEYS/NLP-Text-Classification) — AG News, TF-IDF, document embeddings and classifier evaluation.
+- [Android & Kotlin](https://github.com/EmreBEYS/android-kotlin-learning-projects) — 18 build-verified coursework applications, including Room and Compose.
 
-- Database Engine Architecture
-- Storage Engines
-- Transaction Processing
-- Crash Recovery
-- Compiler Engineering
-- Distributed Systems
+</details>
 
-</td>
-<td width="50%" valign="top">
+## 06 // TECHNICAL TOOLKIT
 
-### Applied Engineering
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/toolkit/engineering-stack-mobile.svg" />
+  <img src="assets/toolkit/engineering-stack.svg" width="100%" alt="Languages: Java, Python, Rust, JavaScript, C++. Databases: YEKDB, PostgreSQL, SQLAlchemy. Backend: Flask. Systems: WAL, MVCC, recovery. Networks: Cisco IOS, IPv4, VLAN. Data: GeoPandas, scikit-learn, SHAP, YOLO. Tools: Git, Actions, Maven, Cargo, JUnit. OS: Windows, macOS, Linux." />
+</picture>
 
-- Backend Development
-- Machine Learning
-- Geospatial Data Analysis
-- Computer Vision
-- Network Engineering
-- Telecommunications
+## 07 // ENGINEERING ROADMAP
 
-</td>
-</tr>
-</table>
+A direction for **2026–2027**, not a set of release-date commitments.
 
----
+| Project | Status | Current boundary / next direction |
+| --- | --- | --- |
+| YEKDB V1 | Completed | Relational engine baseline through Sprint 00-40 |
+| YEKDB V2 | In Progress | Storage/recovery, optimization, row locks and opt-in MVCC; full V2 release gates remain open |
+| YEKDB V3 | Planned | Advanced database architecture; no completion claimed |
+| Distributed YEKDB | Planned | Distributed storage, replication and consensus research |
+| YEKCompiler | In Progress | Sprint 00-07 expression parser; remaining compilation pipeline planned |
+| Telecom Network Simulation | In Progress | Five documented labs; dynamic routing and services next |
 
-## 📅 Project Roadmap — 2026 / 2027
-
-| Project | Status | Priority |
-|---|---|---|
-| YEKDB V1 | ✅ Completed | Flagship |
-| Earthquake Building Damage Analysis | ✅ Completed | Research |
-| UCI Cleveland Heart Disease ML | ✅ Completed | Applied ML |
-| YEKDB V2 | 🚧 In Progress | Primary |
-| YEKCompiler | 📋 Planned | Primary |
-| Telecommunication Project | 📋 Planned | Primary |
-| YEKDB V3 | 📋 Planned | Long-Term |
-| Distributed YEKDB | 📋 Planned | Long-Term |
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="94%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EmreBEYS&theme=tokyonight"/>
-
-<br/>
-
-<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EmreBEYS&theme=tokyonight"/>
-<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EmreBEYS&theme=tokyonight"/>
-
-<br/>
-
-<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EmreBEYS&theme=tokyonight"/>
-<img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EmreBEYS&theme=tokyonight&utcOffset=3"/>
-
-</div>
-
----
-
-## 🐍 Contribution Activity
+## 08 // GITHUB ACTIVITY
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/github-contribution-grid-snake.svg"/>
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/github-contribution-grid-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/profile-overview-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/profile-overview.svg" width="100%" alt="GitHub profile overview: public contribution calendar" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/github-statistics-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/github-statistics.svg" width="390" alt="GitHub statistics: public contributions and repository counts" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/most-used-languages-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/most-used-languages.svg" width="390" alt="Most used languages by bytes in owned public repositories" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/contribution-activity-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/contribution-activity.svg" width="100%" alt="Weekly contribution activity" />
 </picture>
 
-</div>
+<details>
+<summary>Contribution Snake & Pac-Man</summary>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/pacman-contribution-graph-dark.svg" />
+  <img src="https://raw.githubusercontent.com/EmreBEYS/EmreBEYS/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Animation" />
+</picture>
 
-## 🌱 Currently Exploring
-
-<div align="center">
-
-![Database Internals](https://img.shields.io/badge/Database%20Internals-7C3AED?style=for-the-badge)
-![Compiler Design](https://img.shields.io/badge/Compiler%20Design-312E81?style=for-the-badge)
-![Distributed Systems](https://img.shields.io/badge/Distributed%20Systems-2563EB?style=for-the-badge)
-![Networking](https://img.shields.io/badge/Networking-0891B2?style=for-the-badge)
-![System Design](https://img.shields.io/badge/System%20Design-475569?style=for-the-badge)
-
-</div>
-
----
-
-## 🎮 Beyond Code
-
-<div align="center">
-
-`Software Engineering` • `Computer Hardware` • `Networking`
-
-`Technology` • `Public Transportation` • `Gaming`
+</details>
 
 </div>
 
----
+<sub>Generated from GitHub API data. Language share measures repository bytes, not proficiency. Public activity and animations refresh daily; last successful assets remain available if a refresh fails.</sub>
 
-## 📫 Connect With Me
+## 09 // CONNECT
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/yunus-emre-kul-8a75b82b6/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://github.com/EmreBEYS">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 <a href="https://emrebeys.github.io">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
 </a>
 
 <br/><br/>
@@ -457,4 +172,4 @@ An engineering project focused on networking and telecommunication systems.
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:7c3aed,50:312e81,100:0f172a"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:7c3aed,50:312e81,100:0f172a" alt="Midnight Purple footer" />

@@ -1,0 +1,32 @@
+name: Profile Validation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, feature/profile-v2]
+    paths:
+      - "README.md"
+      - "assets/**"
+      - "scripts/**"
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Install YAML validator
+        run: python3 -m pip install PyYAML==6.0.3
+      - name: Validate profile and workflows
+        run: python3 scripts/validate_profile.py
+      - name: Compile Python scripts
+        run: python3 -m compileall -q scripts

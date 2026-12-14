@@ -1,34 +1,56 @@
-name: Generate Contribution Snake
+name: Generate Contribution Snake and Analytics
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: "0 0 * * *"
-  workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main, feature/profile-v2]
+    paths:
+      - ".github/workflows/**"
+      - "scripts/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-generated-output
+  cancel-in-progress: false
 
 jobs:
   generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
-
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-
     steps:
+      - name: Check out source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
       - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push generated files to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+            dist/github-contribution-grid-snake.svg?color_snake=%23A78BFA&color_dots=%23161B22,%23312E81,%235B21B6,%237C3AED,%23A78BFA
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23A78BFA&color_dots=%23161B22,%23312E81,%235B21B6,%237C3AED,%23A78BFA
+      - name: Generate matching GitHub analytics
+        run: python3 scripts/generate_activity.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+      - name: Validate generated SVGs
+        run: python3 scripts/validate_profile.py --generated
+      - name: Preserve existing generated files
+        run: bash scripts/publish-assets.sh
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: publish
+          keep_history: true
+          jekyll: false
+          allow_empty_commit: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

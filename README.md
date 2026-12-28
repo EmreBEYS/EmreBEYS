@@ -27,19 +27,21 @@ My work spans **Database Internals**, **Systems Engineering**, **Compiler Engine
 
 ## 02 // FLAGSHIP PROJECT
 
-<a href="https://github.com/EmreBEYS/YEKDB"><picture><source media="(max-width: 600px)" srcset="assets/projects/yekdb-mobile.svg" /><img src="assets/projects/yekdb.svg" width="100%" alt="YEKDB: a relational database engine built from scratch in Java 21; V1 complete, V2 in progress" /></picture></a>
+<a href="https://github.com/EmreBEYS/YEKDB"><picture><source media="(max-width: 600px)" srcset="assets/projects/yekdb-mobile.svg" /><img src="assets/projects/yekdb.svg" width="100%" alt="YEKDB: a relational database engine built from scratch in Java 21; V1 complete, V2 released as v2.0.0" /></picture></a>
 
-**YEKDB** connects a SQL parser, B+ tree indexes and a page-oriented storage engine with transaction management and ACID-oriented reliability work. The current source includes physical WAL, crash recovery, checkpoints, an LRU buffer pool, cost-based query optimization and row-level concurrency control.
+**YEKDB** connects a SQL parser, B+ tree indexes and a page-oriented storage engine with transaction management and ACID-oriented reliability work. The v2.0.0 release includes physical WAL, crash recovery, checkpoints, an LRU buffer pool, cost-based query optimization and row-level concurrency control.
 
-**MVCC is opt-in per database:** snapshot visibility and row-version chains are implemented; MVCC reads currently use visibility scans rather than historical B+ tree access. V2 remains in progress.
+**MVCC is opt-in per database:** snapshot visibility and row-version chains are implemented; MVCC reads currently use visibility scans rather than historical B+ tree access.
 
-[Source code](https://github.com/EmreBEYS/YEKDB) · [Latest release: v1.0.22](https://github.com/EmreBEYS/YEKDB/releases/tag/v1.0.22) · [Release history](https://github.com/EmreBEYS/YEKDB/releases) · [Verification notes](docs/PROFILE_VERIFICATION.md)
+**V2 is released:** authenticated TCP server, Java client and JDBC driver, persistent stored procedures, and physical backup/restore. Package smoke tests exercise client/server and JDBC access and verify a restored database. The server is intended for trusted local use; TLS and replication are not implemented. Published benchmarks also report higher SQL latency on small workloads compared with V1.
+
+[Source code](https://github.com/EmreBEYS/YEKDB) · [Latest release: v2.0.0](https://github.com/EmreBEYS/YEKDB/releases/tag/v2.0.0) · [Release history](https://github.com/EmreBEYS/YEKDB/releases) · [Verification notes](docs/PROFILE_VERIFICATION.md)
 
 ## 03 // ACTIVE DEVELOPMENT
 
 <div align="center">
 
-<a href="https://github.com/EmreBEYS/YEKDB"><img src="assets/projects/yekdb-v2.svg" width="390" alt="YEKDB V2: IN PROGRESS / SPRINT 01-11" /></a>
+<a href="https://github.com/EmreBEYS/YEKDB"><img src="assets/projects/yekdb-v2.svg" width="390" alt="YEKDB V2: v2.0.0 RELEASED / SPRINT 01-24" /></a>
 <a href="https://github.com/EmreBEYS/YEKCompiler"><img src="assets/projects/yekcompiler.svg" width="390" alt="YEKCompiler: IN PROGRESS / SPRINT 00-07" /></a>
 <a href="https://github.com/EmreBEYS/Telecom-Network-Simulation"><img src="assets/projects/telecom.svg" width="390" alt="Telecom Network Simulation: IN PROGRESS / 5 LABS DOCUMENTED" /></a>
 
@@ -102,7 +104,7 @@ A direction for **2026–2027**, not a set of release-date commitments.
 | Project | Status | Current boundary / next direction |
 | --- | --- | --- |
 | YEKDB V1 | Completed | Relational engine baseline through Sprint 00-40 |
-| YEKDB V2 | In Progress | Storage/recovery, optimization, row locks and opt-in MVCC; full V2 release gates remain open |
+| YEKDB V2 | Released (v2.0.0) | Sprint 01-24; TCP server, JDBC, backup/restore, and release automation |
 | YEKDB V3 | Planned | Advanced database architecture; no completion claimed |
 | Distributed YEKDB | Planned | Distributed storage, replication and consensus research |
 | YEKCompiler | In Progress | Sprint 00-07 expression parser; remaining compilation pipeline planned |
